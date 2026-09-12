@@ -10,6 +10,9 @@ This wiki covers how you can customize the Witch Hat
 ### Adding a Buckle
 <img width=400 src="https://raw.githubusercontent.com/MagishanPixel/mgnresource/refs/heads/main/misc_img/mgn_witch_hat/crafting_buckle.png">
 
+### Make the Brim wider
+<img width=400 src="https://raw.githubusercontent.com/MagishanPixel/mgnresource/refs/heads/main/misc_img/mgn_witch_hat/crafting_wide.png">
+
 ### Decorating
 <img width=400 src="https://raw.githubusercontent.com/MagishanPixel/mgnresource/refs/heads/main/misc_img/mgn_witch_hat/crafting_decorating.png">
 
@@ -27,7 +30,7 @@ BACK
 
 <img width=400 src="https://raw.githubusercontent.com/MagishanPixel/mgnresource/refs/heads/main/misc_img/mgn_witch_hat/mgnwitchhat_craftdirection_back.png">
 
-If you wanna know what type of decor it supports, You can check it out on the Creative Tab:
+If you wanna know what type of decor it supports, You can check it out in the Creative Tab:
 
 <img width=400 src="https://raw.githubusercontent.com/MagishanPixel/mgnresource/refs/heads/main/misc_img/mgn_witch_hat/shows_decors.png">
 
